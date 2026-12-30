@@ -685,6 +685,13 @@
     .stat-card { padding: 20px 16px !important; }
   }
 @media (max-width: 768px) { .hero-bg { background-image: linear-gradient(135deg, rgba(10,10,10,0.85) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.9) 100%), url('/assets/img/hero-mobil.webp') !important; } }
+  .gal { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 280px 280px; gap: 3px; margin-top: 50px; }
+  .gal figure { position: relative; overflow: hidden; border: 1px solid var(--border); }
+  .gal figure:first-child { grid-row: 1 / 3; }
+  .gal img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+  .gal figure:hover img { transform: scale(1.04); }
+  .gal figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 44px 20px 16px; font-size: .8rem; letter-spacing: 3px; color: #f0e04a; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
+  @media (max-width: 768px) { .gal { grid-template-columns: 1fr; grid-template-rows: none; } .gal figure:first-child { grid-row: auto; } .gal img { height: auto; } }
 </style>
 </head>
 <body>
@@ -1103,22 +1110,10 @@
       <div class="section-label">Galeri</div>
       <h2 class="section-title">Mekanımıza<br>Göz At</h2>
     </div>
-    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 250px;gap:3px;margin-top:50px;">
-      <div style="background:var(--card);border:1px solid var(--border);grid-row:1/3;display:flex;align-items:center;justify-content:center;">
-        <span style="font-family:'Pirulen Rg',sans-serif;font-size:1rem;letter-spacing:4px;color:rgba(255,255,255,0.15);">ANA SALON</span>
-      </div>
-      <div style="background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;">
-        <span style="font-family:'Pirulen Rg',sans-serif;font-size:.8rem;letter-spacing:3px;color:rgba(255,255,255,0.15);">HYROX</span>
-      </div>
-      <div style="background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;">
-        <span style="font-family:'Pirulen Rg',sans-serif;font-size:.8rem;letter-spacing:3px;color:rgba(255,255,255,0.15);">BOKS</span>
-      </div>
-      <div style="background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;">
-        <span style="font-family:'Pirulen Rg',sans-serif;font-size:.8rem;letter-spacing:3px;color:rgba(255,255,255,0.15);">DIŞ CEPHE</span>
-      </div>
-      <div style="background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;">
-        <span style="font-family:'Pirulen Rg',sans-serif;font-size:.8rem;letter-spacing:3px;color:rgba(255,255,255,0.15);">SPINNING</span>
-      </div>
+    <div class="gal">
+      <figure><img src="/assets/img/galeri-salon.webp" width="1204" height="950" alt="OXOWER ana salon, sled parkuru ve kardiyo ekipmanları" loading="lazy" decoding="async"><figcaption>Ana Salon</figcaption></figure>
+      <figure><img src="/assets/img/galeri-boks-alani.webp" width="1204" height="950" alt="OXOWER boks ringi ve kum torbaları" loading="lazy" decoding="async"><figcaption>Boks</figcaption></figure>
+      <figure><img src="/assets/img/galeri-dis-cephe.webp" width="1204" height="950" alt="OXOWER dış cephe ve bahçe" loading="lazy" decoding="async"><figcaption>Dış Cephe</figcaption></figure>
     </div>
   </div>
 </section>
@@ -1171,7 +1166,7 @@
     </div>
     <div class="contact-map-area reveal">
       <div class="map-box">
-        <iframe src="https://maps.google.com/maps?q=37.8816,41.1421&z=17&output=embed" allowfullscreen="" loading="lazy" style="margin-top:20px;"></iframe>
+        <iframe src="https://maps.google.com/maps?cid=15398624452385156850&hl=tr&z=17&output=embed" allowfullscreen="" loading="lazy" style="margin-top:20px;"></iframe>
       </div>
       
     </div>
